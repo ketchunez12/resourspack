@@ -1,0 +1,25 @@
+{
+  "providers": [
+    { "type": "bitmap", "file": "minecraft:font/ranks/default.png", "ascent": 8, "height": 9, "chars": ["\uE001"] },
+    { "type": "bitmap", "file": "minecraft:font/ranks/pill.png", "ascent": 8, "height": 9, "chars": ["\uE002"] },
+    { "type": "bitmap", "file": "minecraft:font/ranks/pro.png", "ascent": 8, "height": 9, "chars": ["\uE003"] },
+    { "type": "bitmap", "file": "minecraft:font/ranks/planet.png", "ascent": 8, "height": 9, "chars": ["\uE004"] },
+    { "type": "bitmap", "file": "minecraft:font/ranks/god.png", "ascent": 8, "height": 9, "chars": ["\uE005"] },
+    { "type": "bitmap", "file": "minecraft:font/ranks/yliver.png", "ascent": 8, "height": 9, "chars": ["\uE006"] },
+    { "type": "bitmap", "file": "minecraft:font/ranks/bronza.png", "ascent": 8, "height": 9, "chars": ["\uE007"] },
+    { "type": "bitmap", "file": "minecraft:font/ranks/diamond.png", "ascent": 8, "height": 9, "chars": ["\uE008"] },
+    { "type": "bitmap", "file": "minecraft:font/ranks/brutal.png", "ascent": 8, "height": 9, "chars": ["\uE009"] },
+    { "type": "bitmap", "file": "minecraft:font/ranks/mega.png", "ascent": 8, "height": 9, "chars": ["\uE00A"] },
+    { "type": "bitmap", "file": "minecraft:font/ranks/helper.png", "ascent": 8, "height": 9, "chars": ["\uE00B"] },
+    { "type": "bitmap", "file": "minecraft:font/ranks/moder.png", "ascent": 8, "height": 9, "chars": ["\uE00C"] },
+    { "type": "bitmap", "file": "minecraft:font/ranks/st_moder.png", "ascent": 8, "height": 9, "chars": ["\uE00D"] },
+    { "type": "bitmap", "file": "minecraft:font/ranks/cheater.png", "ascent": 8, "height": 9, "chars": ["\uE00E"] },
+    { "type": "bitmap", "file": "minecraft:font/ranks/gl_moder.png", "ascent": 8, "height": 9, "chars": ["\uE00F"] },
+    { "type": "bitmap", "file": "minecraft:font/ranks/ml_admin.png", "ascent": 8, "height": 9, "chars": ["\uE010"] },
+    { "type": "bitmap", "file": "minecraft:font/ranks/admin.png", "ascent": 8, "height": 9, "chars": ["\uE011"] },
+    { "type": "bitmap", "file": "minecraft:font/ranks/planet_adm.png", "ascent": 8, "height": 9, "chars": ["\uE012"] },
+    { "type": "bitmap", "file": "minecraft:font/ranks/owner.png", "ascent": 8, "height": 9, "chars": ["\uE013"] },
+    { "type": "bitmap", "file": "minecraft:font/ranks/tex_admin.png", "ascent": 8, "height": 9, "chars": ["\uE014"] },
+    { "type": "bitmap", "file": "minecraft:font/ranks/creator.png", "ascent": 8, "height": 9, "chars": ["\uE015"] }
+  ]
+}
